@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Archivos de origen">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Archivos de recursos">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Capa_Dominio">
+      <UniqueIdentifier>{008dfd86-eebd-437a-9c23-060d7676a918}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Capa_Logica">
+      <UniqueIdentifier>{0a7cf192-2304-40ea-a4a6-996c24b18ff3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Capa_Presentacion">
+      <UniqueIdentifier>{4812b3b6-dd16-4e6a-9deb-87c22c422783}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Datos">
+      <UniqueIdentifier>{c7691dae-930c-4bf1-bec0-7ab280863add}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="GestionClinica.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="Capa_Logica\ClinicaService.cpp">
+      <Filter>Capa_Logica</Filter>
+    </ClCompile>
+    <ClCompile Include="Capa_Presentacion\MainWindow.cpp">
+      <Filter>Capa_Presentacion</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Capa_Dominio\Entidades.h">
+      <Filter>Capa_Dominio</Filter>
+    </ClInclude>
+    <ClInclude Include="Capa_Logica\ClinicaService.h">
+      <Filter>Capa_Logica</Filter>
+    </ClInclude>
+    <ClInclude Include="Datos\GeneradorMasivo.h">
+      <Filter>Datos</Filter>
+    </ClInclude>
+    <ClInclude Include="Capa_Presentacion\MainWindow.h">
+      <Filter>Capa_Presentacion</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

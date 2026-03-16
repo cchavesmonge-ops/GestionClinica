@@ -1,0 +1,12 @@
+#include <QApplication>
+#include "Capa_Presentacion/MainWindow.h"
+
+int main(int argc, char* argv[])
+{
+    QApplication app(argc, argv);
+
+    MainWindow ventana;
+    ventana.show();
+
+    return app.exec();
+}
